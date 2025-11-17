@@ -1,5 +1,5 @@
 # C 2D Arrays - Full Tutorial Code  
-**CBSE Class 11/12 | DSA | Placements**
+**CBSE Class 11/12 | DSA | College Beginners in C**
 
 > Watch Full Video: [YouTube Link Here](https://youtu.be/your-video-id)  
 > Subscribe: [CS with UT]  (https://youtube.com/@cswithut?si=XnLpOOgdQkJAMfZ5 )
