@@ -2,7 +2,7 @@
 **CBSE Class 11/12 | DSA | Placements**
 
 > Watch Full Video: [YouTube Link Here](https://youtu.be/your-video-id)  
-> Subscribe: [CS with UT](https://youtube.com/@yourchannel)
+> Subscribe: [CS with UT]  (https://youtube.com/@cswithut?si=XnLpOOgdQkJAMfZ5 )
 
 ---
 
