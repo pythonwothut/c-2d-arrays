@@ -1,7 +1,7 @@
 # C 2D Arrays - Full Tutorial Code  
 **CBSE Class 11/12 | DSA | College Beginners in C**
 
-> Watch Full Video: [YouTube Link Here](https://youtu.be/7LPhGEd6RvM)
+> Watch Full Video: (https://youtu.be/7LPhGEd6RvM)
 > Subscribe: [CS with UT]  (https://youtube.com/@cswithut?si=XnLpOOgdQkJAMfZ5 )
 
 ---
